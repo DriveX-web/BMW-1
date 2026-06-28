@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveX | BMW Lineup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-drive">DRIVE</span><span class="brand-x">X</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#lineup">Lineup</a>
+        <a href="#performance">Performance</a>
+        <a href="#electric">Electric</a>
+        <a href="#footer">Contact</a>
+      </nav>
+      <div class="header-tag">BMW DIVISION</div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="top" class="hero">
+    <div class="hero-grille" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">DriveX Showroom &mdash; Munich Engineering</p>
+      <h1 class="hero-title">FIFTEEN MACHINES.<br>ONE OBSESSION.</h1>
+      <p class="hero-sub">Every current BMW body style, engine, and drivetrain in the DriveX catalogue &mdash; specced, gauged, and ready to compare.</p>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">15</span>
+        <span class="stat-label">Models Listed</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">625</span>
+        <span class="stat-label">Peak Horsepower (M5)</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">3.2<small>s</small></span>
+        <span class="stat-label">Fastest 0&ndash;100 km/h</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Body Styles</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FILTER BAR ===== -->
+  <section id="lineup" class="filter-bar">
+    <div class="filter-inner">
+      <span class="filter-label">Filter the lineup</span>
+      <div class="filter-pills" id="filterPills">
+        <button class="pill is-active" data-filter="all">All</button>
+        <button class="pill" data-filter="sedan">Sedan</button>
+        <button class="pill" data-filter="coupe">Coupe</button>
+        <button class="pill" data-filter="suv">SUV</button>
+        <button class="pill" data-filter="roadster">Roadster</button>
+        <button class="pill" data-filter="m-performance">M Performance</button>
+        <button class="pill" data-filter="electric">Electric</button>
+      </div>
+      <p class="filter-count"><span id="resultCount">15</span> models shown</p>
+    </div>
+  </section>
+
+  <!-- ===== CARD GRID ===== -->
+  <main class="model-grid" id="modelGrid">
+
+    <!-- 1 -->
+    <article class="card" data-category="coupe" data-hp="255" data-name="2 Series Coupe">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Compact Coupe</p>
+          <h2 class="card-name">2 Series Coupe</h2>
+        </div>
+        <span class="card-tag">COUPE</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:41" data-hp="255">
+          <span class="gauge-value">255</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>295 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.7 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD / xDrive optional</td></tr>
+          <tr><th>From</th><td>$39,500</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="card" data-category="sedan" data-hp="255" data-name="3 Series">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Sports Sedan</p>
+          <h2 class="card-name">3 Series</h2>
+        </div>
+        <span class="card-tag">SEDAN</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:41" data-hp="255">
+          <span class="gauge-value">255</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>295 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.6 s</td></tr>
+          <tr><th>Top Speed</th><td>235 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD / xDrive optional</td></tr>
+          <tr><th>From</th><td>$44,300</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="card" data-category="coupe" data-hp="255" data-name="4 Series Coupe">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Grand Coupe Styling</p>
+          <h2 class="card-name">4 Series Coupe</h2>
+        </div>
+        <span class="card-tag">COUPE</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:41" data-hp="255">
+          <span class="gauge-value">255</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>295 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.5 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD / xDrive optional</td></tr>
+          <tr><th>From</th><td>$48,200</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="card" data-category="sedan" data-hp="375" data-name="5 Series 540i">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Executive Sedan</p>
+          <h2 class="card-name">5 Series 540i</h2>
+        </div>
+        <span class="card-tag">SEDAN</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:60" data-hp="375">
+          <span class="gauge-value">375</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>369 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>4.6 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD / xDrive optional</td></tr>
+          <tr><th>From</th><td>$61,900</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="card" data-category="sedan" data-hp="375" data-name="7 Series 740i">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Flagship Sedan</p>
+          <h2 class="card-name">7 Series 740i</h2>
+        </div>
+        <span class="card-tag">SEDAN</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:60" data-hp="375">
+          <span class="gauge-value">375</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>369 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>4.9 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$94,500</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="card" data-category="coupe" data-hp="335" data-name="8 Series Gran Coupe">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Grand Touring Coupe</p>
+          <h2 class="card-name">8 Series Gran Coupe</h2>
+        </div>
+        <span class="card-tag">COUPE</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:54" data-hp="335">
+          <span class="gauge-value">335</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>369 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.2 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$87,100</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="card" data-category="suv" data-hp="241" data-name="X1">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Compact SUV</p>
+          <h2 class="card-name">X1</h2>
+        </div>
+        <span class="card-tag">SUV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:39" data-hp="241">
+          <span class="gauge-value">241</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>295 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>6.3 s</td></tr>
+          <tr><th>Top Speed</th><td>235 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$39,000</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 8 -->
+    <article class="card" data-category="suv" data-hp="248" data-name="X3">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Compact SUV</p>
+          <h2 class="card-name">X3</h2>
+        </div>
+        <span class="card-tag">SUV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:40" data-hp="248">
+          <span class="gauge-value">248</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>258 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>6.0 s</td></tr>
+          <tr><th>Top Speed</th><td>240 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$47,100</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 9 -->
+    <article class="card" data-category="suv" data-hp="375" data-name="X5 xDrive40i">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Mid-Size SUV</p>
+          <h2 class="card-name">X5 xDrive40i</h2>
+        </div>
+        <span class="card-tag">SUV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:60" data-hp="375">
+          <span class="gauge-value">375</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>398 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.3 s</td></tr>
+          <tr><th>Top Speed</th><td>245 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$66,300</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="card" data-category="suv" data-hp="375" data-name="X7 xDrive40i">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Full-Size SUV</p>
+          <h2 class="card-name">X7 xDrive40i</h2>
+        </div>
+        <span class="card-tag">SUV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:60" data-hp="375">
+          <span class="gauge-value">375</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>398 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.8 s</td></tr>
+          <tr><th>Top Speed</th><td>240 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$80,400</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 11 -->
+    <article class="card" data-category="roadster" data-hp="255" data-name="Z4 sDrive30i">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Two-Seat Roadster</p>
+          <h2 class="card-name">Z4 sDrive30i</h2>
+        </div>
+        <span class="card-tag">ROADSTER</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:41" data-hp="255">
+          <span class="gauge-value">255</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>2.0L Turbo Inline-4</td></tr>
+          <tr><th>Torque</th><td>295 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>5.4 s</td></tr>
+          <tr><th>Top Speed</th><td>250 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD</td></tr>
+          <tr><th>From</th><td>$52,300</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 12 -->
+    <article class="card" data-category="m-performance" data-hp="473" data-name="M3 Competition">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">M Performance Sedan</p>
+          <h2 class="card-name">M3 Competition</h2>
+        </div>
+        <span class="card-tag card-tag--m">M</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:76" data-hp="473">
+          <span class="gauge-value">473</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>3.0L Twin-Turbo Inline-6</td></tr>
+          <tr><th>Torque</th><td>406 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>3.5 s</td></tr>
+          <tr><th>Top Speed</th><td>290 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>RWD / xDrive optional</td></tr>
+          <tr><th>From</th><td>$76,400</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 13 -->
+    <article class="card" data-category="m-performance" data-hp="625" data-name="M5 Competition">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">M Performance Sedan</p>
+          <h2 class="card-name">M5 Competition</h2>
+        </div>
+        <span class="card-tag card-tag--m">M</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:100" data-hp="625">
+          <span class="gauge-value">625</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Engine</th><td>4.4L Twin-Turbo V8</td></tr>
+          <tr><th>Torque</th><td>553 lb&#8209;ft</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>3.2 s</td></tr>
+          <tr><th>Top Speed</th><td>305 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>xDrive AWD</td></tr>
+          <tr><th>From</th><td>$111,300</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 14 -->
+    <article class="card" data-category="electric" data-hp="516" data-name="iX xDrive50">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Electric SUV</p>
+          <h2 class="card-name">iX xDrive50</h2>
+        </div>
+        <span class="card-tag card-tag--e">EV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:82" data-hp="516">
+          <span class="gauge-value">516</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Motor</th><td>Dual Electric Motors</td></tr>
+          <tr><th>Range</th><td>~520 km (WLTP)</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>4.6 s</td></tr>
+          <tr><th>Top Speed</th><td>200 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>AWD, Dual-Motor</td></tr>
+          <tr><th>From</th><td>$87,900</td></tr>
+        </table>
+      </div>
+    </article>
+
+    <!-- 15 -->
+    <article class="card" data-category="electric" data-hp="536" data-name="i4 M50">
+      <div class="card-stripe"></div>
+      <div class="card-head">
+        <div>
+          <p class="card-eyebrow">Electric Gran Coupe</p>
+          <h2 class="card-name">i4 M50</h2>
+        </div>
+        <span class="card-tag card-tag--e">EV</span>
+      </div>
+      <div class="card-body">
+        <div class="gauge" style="--pct:86" data-hp="536">
+          <span class="gauge-value">536</span>
+          <span class="gauge-unit">HP</span>
+        </div>
+        <table class="spec-table">
+          <tr><th>Motor</th><td>Dual Electric Motors</td></tr>
+          <tr><th>Range</th><td>~365 km (WLTP)</td></tr>
+          <tr><th>0&ndash;100 km/h</th><td>3.9 s</td></tr>
+          <tr><th>Top Speed</th><td>225 km/h</td></tr>
+          <tr><th>Drivetrain</th><td>AWD, Dual-Motor</td></tr>
+          <tr><th>From</th><td>$67,300</td></tr>
+        </table>
+      </div>
+    </article>
+
+  </main>
+
+  <p class="no-results" id="noResults" hidden>No models match that filter &mdash; try another category.</p>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-drive">DRIVE</span><span class="brand-x">X</span>
+        <p>BMW Division &middot; Specs shown are manufacturer estimates and vary by market and trim.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="#lineup">Lineup</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 DriveX Group Project. For coursework purposes only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
